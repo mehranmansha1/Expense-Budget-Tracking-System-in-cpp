@@ -1,6 +1,6 @@
 # 💸 Expense & Budget Tracking System in Cpp
 
-A fully functional **console-based Personal Expense & Budget Tracking System** built in C++ that helps you track every rupee. Set your monthly budget, log income and expenses by category, and get smart warnings before you overspend — all without a database.
+A fully functional **console-based Personal Expense & Budget Tracking System** built in C++ that helps you track every rupee. Set your monthly budget, log income and expenses by category, and get smart warnings before you overspend, all without a database.
 
 ---
 
